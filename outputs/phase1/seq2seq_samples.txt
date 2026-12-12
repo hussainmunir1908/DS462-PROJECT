@@ -1,0 +1,19 @@
+TEST ROUGE: {'rouge1': 0.43587096117150803, 'rouge2': 0.24130913742089768, 'rougeL': 0.39625783960491706}
+[0] SOURCE: A system for monitoring blood flow in femorodistal vein grafts with Doppler ultrasonography in the immediate postoperative period has been developed. Twenty-three grafts have been monitored for period...
+    REFERENCE: Perioperative monitoring of blood flow in femoroinfragenicular vein grafts with Doppler ultrasonography: a preliminary report
+    MODEL:     doppler ultrasonography of blood flow after doppler ultrasonography
+[1] SOURCE: High-dose aprotinin for reduction of intra- and postoperative blood loss was associated with profound hypotension and flushing in a 3.5-year-old child who underwent cardiac surgery. Treatment with nor...
+    REFERENCE: Adverse haemodynamic effects of high-dose aprotinin in a paediatric cardiac surgical patient
+    MODEL:     in high - dose cardiac loss
+[2] SOURCE: The relationship between preoperative ability levels and postoperative changes in cognitive function was examined among 23 left (LTL) and 19 right (RTL) temporal lobectomy patients using a battery of ...
+    REFERENCE: Prediction of cognitive change as a function of preoperative ability status among temporal lobectomy patients seen at 6-month follow-up
+    MODEL:     the relationship between cognitive function and memory function before
+[3] SOURCE: The acute aseptic meningitis syndrome is an entity that presents a diagnostic challenge to the clinician. Although many infectious and noninfectious etiologies exist for this syndrome, viruses, especi...
+    REFERENCE: The acute aseptic meningitis syndrome
+    MODEL:     acute aseptic meningitis syndrome
+[4] SOURCE: The effect of serum K+ of the alarm reaction induced by the participation to an experimental noninvasive study was evaluated in 35 subjects with borderline hypertension and in 18 essential hypertensiv...
+    REFERENCE: Alarm reaction and serum K+ in hypertensive patients
+    MODEL:     noninvasive effects of experimental hypertension on the differential sensitivity of blood pressure and serum potassium
+[5] SOURCE: Perianal streptococcal cellulitis is described occurring in a 5-year-old boy. The condition also involved the penis and presented as a possible case of sexual abuse. The correct diagnosis was establis...
+    REFERENCE: Perianal streptococcal cellulitis with penile involvement
+    MODEL:     perianal in, a child

@@ -1,0 +1,115 @@
+===== encoder =====
+encoder parameters: 4,419,077
+epoch  1/10 train_loss=1.3663 val_loss=1.0155 train_acc=0.417 val_acc=0.578 [15s] gpu_peak=1.20GB  <- best
+epoch  2/10 train_loss=0.9408 val_loss=0.9481 train_acc=0.617 val_acc=0.621 [30s] gpu_peak=1.20GB  <- best
+epoch  3/10 train_loss=0.7961 val_loss=0.9442 train_acc=0.667 val_acc=0.631 [45s] gpu_peak=1.20GB  <- best
+epoch  4/10 train_loss=0.6946 val_loss=1.0513 train_acc=0.698 val_acc=0.590 [60s] gpu_peak=1.20GB
+epoch  5/10 train_loss=0.6229 val_loss=1.0707 train_acc=0.726 val_acc=0.575 [75s] gpu_peak=1.20GB
+epoch  6/10 train_loss=0.5477 val_loss=1.2176 train_acc=0.751 val_acc=0.546 [90s] gpu_peak=1.20GB
+epoch  7/10 train_loss=0.4920 val_loss=1.3210 train_acc=0.766 val_acc=0.550 [105s] gpu_peak=1.20GB
+epoch  8/10 train_loss=0.4423 val_loss=1.4382 train_acc=0.782 val_acc=0.518 [120s] gpu_peak=1.20GB
+epoch  9/10 train_loss=0.4112 val_loss=1.5421 train_acc=0.793 val_acc=0.512 [135s] gpu_peak=1.20GB
+epoch 10/10 train_loss=0.3910 val_loss=1.6212 train_acc=0.799 val_acc=0.498 [150s] gpu_peak=1.20GB
+TEST accuracy = 0.6066
+                                 precision    recall  f1-score   support
+
+                      neoplasms      0.640     0.821     0.720       633
+      digestive system diseases      0.517     0.679     0.587       299
+        nervous system diseases      0.556     0.634     0.592       385
+        cardiovascular diseases      0.657     0.784     0.714       610
+general pathological conditions      0.595     0.319     0.416       961
+
+                       accuracy                          0.607      2888
+                      macro avg      0.593     0.647     0.606      2888
+                   weighted avg      0.605     0.607     0.587      2888
+
+[[520  24  28  18  43]
+ [ 40 203   3   8  45]
+ [ 43  11 244  21  66]
+ [ 19  15  43 478  55]
+ [190 140 121 203 307]]
+[0] Obstructive sleep apnea following topical oropharyngeal anesthesia in loud snorers. Previous studies support the presence of an upper airway reflex mechanism th...
+    true: nervous system diseases | predicted: general pathological conditions (confidence 0.56) WRONG
+[1] Neutrophil function and pyogenic infections in bone marrow transplant recipients. In a consecutive entry trial, the incidence and time course of decreased neutr...
+    true: general pathological conditions | predicted: neoplasms (confidence 0.79) WRONG
+[2] A phase II study of combined methotrexate and teniposide infusions prior to reinduction therapy in relapsed childhood acute lymphoblastic leukemia: a Pediatric ...
+    true: general pathological conditions | predicted: neoplasms (confidence 0.87) WRONG
+[3] Flow cytometric DNA analysis of parathyroid tumors. Implication of aneuploidy for pathologic and biologic classification. The previous cytometric studies on par...
+    true: neoplasms | predicted: neoplasms (confidence 0.79) OK
+[4] Paraneoplastic vasculitic neuropathy: a treatable neuropathy. Paraneoplastic vasculitic neuropathy has been recently described. We report the first case of this...
+    true: cardiovascular diseases | predicted: neoplasms (confidence 0.45) WRONG
+[5] Treatment of childhood angiomatous diseases with recombinant interferon alfa-2a. A heterogeneous group of five patients with progressive, invasive angiomatous d...
+    true: neoplasms | predicted: neoplasms (confidence 0.62) OK
+===== decoder =====
+train windows=28623 val windows=2519
+decoder parameters: 5,209,600
+epoch  1/15 train_loss=5.6872 val_loss=4.6826 train_acc=0.178 val_acc=0.253 [33s] gpu_peak=1.37GB  <- best
+epoch  2/15 train_loss=4.2347 val_loss=4.1587 train_acc=0.295 val_acc=0.290 [63s] gpu_peak=1.37GB  <- best
+epoch  3/15 train_loss=3.8524 val_loss=3.9043 train_acc=0.324 val_acc=0.312 [92s] gpu_peak=1.37GB  <- best
+epoch  4/15 train_loss=3.6367 val_loss=3.7500 train_acc=0.343 val_acc=0.327 [120s] gpu_peak=1.37GB  <- best
+epoch  5/15 train_loss=3.4909 val_loss=3.6511 train_acc=0.357 val_acc=0.337 [148s] gpu_peak=1.37GB  <- best
+epoch  6/15 train_loss=3.3842 val_loss=3.5750 train_acc=0.367 val_acc=0.345 [177s] gpu_peak=1.37GB  <- best
+epoch  7/15 train_loss=3.3009 val_loss=3.5243 train_acc=0.376 val_acc=0.351 [205s] gpu_peak=1.37GB  <- best
+epoch  8/15 train_loss=3.2358 val_loss=3.4850 train_acc=0.382 val_acc=0.355 [234s] gpu_peak=1.37GB  <- best
+epoch  9/15 train_loss=3.1822 val_loss=3.4504 train_acc=0.388 val_acc=0.359 [262s] gpu_peak=1.37GB  <- best
+epoch 10/15 train_loss=3.1395 val_loss=3.4257 train_acc=0.393 val_acc=0.362 [290s] gpu_peak=1.37GB  <- best
+epoch 11/15 train_loss=3.1049 val_loss=3.4087 train_acc=0.396 val_acc=0.364 [319s] gpu_peak=1.37GB  <- best
+epoch 12/15 train_loss=3.0769 val_loss=3.3952 train_acc=0.399 val_acc=0.365 [347s] gpu_peak=1.37GB  <- best
+epoch 13/15 train_loss=3.0557 val_loss=3.3873 train_acc=0.402 val_acc=0.367 [376s] gpu_peak=1.37GB  <- best
+epoch 14/15 train_loss=3.0398 val_loss=3.3781 train_acc=0.403 val_acc=0.368 [404s] gpu_peak=1.37GB  <- best
+epoch 15/15 train_loss=3.0294 val_loss=3.3733 train_acc=0.405 val_acc=0.369 [432s] gpu_peak=1.37GB  <- best
+best validation perplexity = 29.2
+validation perplexity: 29.2
+PROMPT: diabetes is a disease that
+  -> diabetes is a disease that affects the skin and other parts of the body. people with diabetes are at increased risk of developing diabetes and also with high blood pressure. the risk for diabetes is high, and people with diabetes who are
+PROMPT: patients with high blood pressure
+  -> patients with high blood pressure and elevated blood pressure in the patients with hypertension. the present study demonstrated that high blood pressure in patients with hypertension is a major cause in patients with a history of hypertension (hypertension). hypertension occurred in
+PROMPT: the most common symptoms of
+  -> the most common symptoms of syndrome.
+PROMPT: treatment of lung cancer
+  -> treatment of lung cancer. - certain factors affect prognosis (chance of recovery) and treatment options. - lung cancer. - lung cancer. - lung cancer. - lymph ducts. a blood test (a test in which tissue
+PROMPT: in this study we found that
+  -> in this study we found that is a factor in determining the of the risk of colorectal cancer. because the role of factors in our understanding of the and of the risk of colorectal cancer in an attempt to identify
+===== seq2seq =====
+seq2seq parameters: 7,578,624
+epoch  1/20 train_loss=6.7770 val_loss=5.5758 train_acc=0.123 val_acc=0.201 [17s] gpu_peak=1.28GB  <- best
+epoch  2/20 train_loss=5.1727 val_loss=4.8364 train_acc=0.227 val_acc=0.255 [34s] gpu_peak=1.28GB  <- best
+epoch  3/20 train_loss=4.4127 val_loss=4.2586 train_acc=0.284 val_acc=0.302 [51s] gpu_peak=1.28GB  <- best
+epoch  4/20 train_loss=3.8099 val_loss=3.8763 train_acc=0.334 val_acc=0.337 [67s] gpu_peak=1.28GB  <- best
+epoch  5/20 train_loss=3.3450 val_loss=3.6375 train_acc=0.380 val_acc=0.363 [84s] gpu_peak=1.28GB  <- best
+epoch  6/20 train_loss=2.9670 val_loss=3.4811 train_acc=0.424 val_acc=0.383 [101s] gpu_peak=1.28GB  <- best
+epoch  7/20 train_loss=2.6493 val_loss=3.3584 train_acc=0.465 val_acc=0.400 [117s] gpu_peak=1.28GB  <- best
+epoch  8/20 train_loss=2.3720 val_loss=3.2618 train_acc=0.506 val_acc=0.426 [134s] gpu_peak=1.28GB  <- best
+epoch  9/20 train_loss=2.1385 val_loss=3.2118 train_acc=0.541 val_acc=0.439 [151s] gpu_peak=1.28GB  <- best
+epoch 10/20 train_loss=1.9253 val_loss=3.1664 train_acc=0.577 val_acc=0.450 [167s] gpu_peak=1.28GB  <- best
+epoch 11/20 train_loss=1.7464 val_loss=3.1469 train_acc=0.608 val_acc=0.465 [184s] gpu_peak=1.28GB  <- best
+epoch 12/20 train_loss=1.5912 val_loss=3.1387 train_acc=0.638 val_acc=0.476 [201s] gpu_peak=1.28GB  <- best
+epoch 13/20 train_loss=1.4590 val_loss=3.1253 train_acc=0.664 val_acc=0.484 [217s] gpu_peak=1.28GB  <- best
+epoch 14/20 train_loss=1.3529 val_loss=3.1014 train_acc=0.685 val_acc=0.496 [234s] gpu_peak=1.28GB  <- best
+epoch 15/20 train_loss=1.2600 val_loss=3.1232 train_acc=0.704 val_acc=0.494 [251s] gpu_peak=1.28GB
+epoch 16/20 train_loss=1.1816 val_loss=3.1232 train_acc=0.721 val_acc=0.506 [267s] gpu_peak=1.28GB
+epoch 17/20 train_loss=1.1246 val_loss=3.1244 train_acc=0.733 val_acc=0.511 [284s] gpu_peak=1.28GB
+epoch 18/20 train_loss=1.0785 val_loss=3.1280 train_acc=0.743 val_acc=0.513 [301s] gpu_peak=1.28GB
+epoch 19/20 train_loss=1.0399 val_loss=3.1346 train_acc=0.751 val_acc=0.516 [318s] gpu_peak=1.28GB
+epoch 20/20 train_loss=1.0070 val_loss=3.1467 train_acc=0.759 val_acc=0.519 [335s] gpu_peak=1.28GB
+TEST ROUGE: {'rouge1': 0.4359, 'rouge2': 0.2413, 'rougeL': 0.3963}
+TEST ROUGE: {'rouge1': 0.43587096117150803, 'rouge2': 0.24130913742089768, 'rougeL': 0.39625783960491706}
+[0] SOURCE: A system for monitoring blood flow in femorodistal vein grafts with Doppler ultrasonography in the immediate postoperative period has been developed. Twenty-three grafts have been monitored for period...
+    REFERENCE: Perioperative monitoring of blood flow in femoroinfragenicular vein grafts with Doppler ultrasonography: a preliminary report
+    MODEL:     doppler ultrasonography of blood flow after doppler ultrasonography
+[1] SOURCE: High-dose aprotinin for reduction of intra- and postoperative blood loss was associated with profound hypotension and flushing in a 3.5-year-old child who underwent cardiac surgery. Treatment with nor...
+    REFERENCE: Adverse haemodynamic effects of high-dose aprotinin in a paediatric cardiac surgical patient
+    MODEL:     in high - dose cardiac loss
+[2] SOURCE: The relationship between preoperative ability levels and postoperative changes in cognitive function was examined among 23 left (LTL) and 19 right (RTL) temporal lobectomy patients using a battery of ...
+    REFERENCE: Prediction of cognitive change as a function of preoperative ability status among temporal lobectomy patients seen at 6-month follow-up
+    MODEL:     the relationship between cognitive function and memory function before
+[3] SOURCE: The acute aseptic meningitis syndrome is an entity that presents a diagnostic challenge to the clinician. Although many infectious and noninfectious etiologies exist for this syndrome, viruses, especi...
+    REFERENCE: The acute aseptic meningitis syndrome
+    MODEL:     acute aseptic meningitis syndrome
+[4] SOURCE: The effect of serum K+ of the alarm reaction induced by the participation to an experimental noninvasive study was evaluated in 35 subjects with borderline hypertension and in 18 essential hypertensiv...
+    REFERENCE: Alarm reaction and serum K+ in hypertensive patients
+    MODEL:     noninvasive effects of experimental hypertension on the differential sensitivity of blood pressure and serum potassium
+[5] SOURCE: Perianal streptococcal cellulitis is described occurring in a 5-year-old boy. The condition also involved the penis and presented as a possible case of sexual abuse. The correct diagnosis was establis...
+    REFERENCE: Perianal streptococcal cellulitis with penile involvement
+    MODEL:     perianal in, a child
+ALLDONE

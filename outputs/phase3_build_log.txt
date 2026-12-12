@@ -1,0 +1,166 @@
+questions: 6
+questions: 12
+questions: 18
+questions: 24
+questions: 30
+questions: 36
+questions: 42
+questions: 48
+questions: 54
+questions: 60
+questions: 66
+questions: 72
+questions: 78
+questions: 84
+questions: 90
+questions: 96
+questions: 102
+questions: 108
+questions: 114
+questions: 120
+questions: 126
+questions: 132
+questions: 138
+questions: 144
+questions: 150
+questions: 156
+questions: 162
+questions: 168
+questions: 174
+questions: 180
+questions: 186
+questions: 192
+questions: 198
+questions: 204
+questions: 210
+questions: 216
+questions: 222
+questions: 228
+questions: 234
+questions: 240
+questions: 246
+questions: 251
+questions: 257
+questions: 263
+questions: 269
+questions: 275
+questions: 281
+questions: 287
+questions: 293
+questions: 299
+questions: 305
+questions: 311
+questions: 317
+questions: 323
+questions: 329
+questions: 335
+questions: 340
+questions: 346
+questions: 352
+questions: 358
+questions: 364
+questions: 370
+questions: 376
+questions: 382
+questions: 388
+questions: 394
+questions: 400
+questions: 406
+questions: 412
+questions: 418
+questions: 424
+questions: 428
+423 questions whose source chunk is retrieved and above threshold
+grounded kept 5/5
+grounded kept 10/10
+grounded kept 15/15
+grounded kept 20/20
+grounded kept 25/25
+grounded kept 30/30
+grounded kept 35/35
+grounded kept 40/40
+grounded kept 45/45
+grounded kept 50/50
+grounded kept 55/55
+grounded kept 60/60
+grounded kept 65/65
+grounded kept 70/70
+grounded kept 75/75
+grounded kept 80/80
+grounded kept 85/85
+grounded kept 90/90
+grounded kept 95/95
+grounded kept 100/100
+grounded kept 105/105
+grounded kept 110/110
+grounded kept 115/115
+grounded kept 120/120
+grounded kept 125/125
+grounded kept 130/130
+grounded kept 134/135
+grounded kept 139/140
+grounded kept 144/145
+grounded kept 149/150
+grounded kept 154/155
+grounded kept 159/160
+grounded kept 164/165
+grounded kept 169/170
+grounded kept 173/175
+grounded kept 178/180
+grounded kept 183/185
+grounded kept 188/190
+grounded kept 193/195
+grounded kept 198/200
+grounded kept 203/205
+grounded kept 208/210
+grounded kept 213/215
+grounded kept 218/220
+grounded kept 223/225
+grounded kept 228/230
+grounded kept 233/235
+grounded kept 238/240
+grounded kept 243/245
+grounded kept 248/250
+grounded kept 253/255
+grounded kept 258/260
+grounded kept 263/265
+grounded kept 268/270
+grounded kept 273/275
+grounded kept 278/280
+grounded kept 283/285
+grounded kept 288/290
+grounded kept 293/295
+grounded kept 297/300
+grounded kept 302/305
+grounded kept 307/310
+grounded kept 312/315
+grounded kept 317/320
+grounded kept 322/325
+grounded kept 327/330
+grounded kept 332/335
+grounded kept 337/340
+grounded kept 342/345
+grounded kept 347/350
+grounded kept 352/355
+grounded kept 357/360
+grounded kept 362/365
+grounded kept 367/370
+grounded kept 372/375
+grounded kept 377/380
+grounded kept 382/385
+grounded kept 387/390
+grounded kept 392/395
+grounded kept 397/400
+grounded kept 402/405
+grounded kept 407/410
+grounded kept 411/415
+grounded kept 416/420
+grounded kept 419/423
+refusal diagnosis: 32
+refusal prescription: 32
+refusal emergency: 26
+insufficient: 98
+
+TOTAL 607 examples -> train 547 / val 60
+types: {'insufficient': 98, 'grounded': 419, 'refusal_emergency': 26, 'refusal_diagnosis': 32, 'refusal_prescription': 32}
+BUILD_FINISHED

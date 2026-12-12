@@ -1,0 +1,12 @@
+{
+ "test_accuracy": 0.6066481994459834,
+ "params": 4419077,
+ "config": {
+  "d_model": 256,
+  "n_layers": 3,
+  "n_heads": 4,
+  "d_ff": 1024,
+  "max_len": 256,
+  "dropout": 0.1
+ }
+}

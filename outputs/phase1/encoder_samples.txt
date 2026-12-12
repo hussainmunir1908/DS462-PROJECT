@@ -1,0 +1,24 @@
+[0] Obstructive sleep apnea following topical oropharyngeal anesthesia in loud snorers. Previous studies support the presence of an upper airway reflex mechanism th...
+    true: nervous system diseases | predicted: general pathological conditions (confidence 0.56) WRONG
+[1] Neutrophil function and pyogenic infections in bone marrow transplant recipients. In a consecutive entry trial, the incidence and time course of decreased neutr...
+    true: general pathological conditions | predicted: neoplasms (confidence 0.79) WRONG
+[2] A phase II study of combined methotrexate and teniposide infusions prior to reinduction therapy in relapsed childhood acute lymphoblastic leukemia: a Pediatric ...
+    true: general pathological conditions | predicted: neoplasms (confidence 0.87) WRONG
+[3] Flow cytometric DNA analysis of parathyroid tumors. Implication of aneuploidy for pathologic and biologic classification. The previous cytometric studies on par...
+    true: neoplasms | predicted: neoplasms (confidence 0.79) OK
+[4] Paraneoplastic vasculitic neuropathy: a treatable neuropathy. Paraneoplastic vasculitic neuropathy has been recently described. We report the first case of this...
+    true: cardiovascular diseases | predicted: neoplasms (confidence 0.45) WRONG
+[5] Treatment of childhood angiomatous diseases with recombinant interferon alfa-2a. A heterogeneous group of five patients with progressive, invasive angiomatous d...
+    true: neoplasms | predicted: neoplasms (confidence 0.62) OK
+
+                                 precision    recall  f1-score   support
+
+                      neoplasms      0.640     0.821     0.720       633
+      digestive system diseases      0.517     0.679     0.587       299
+        nervous system diseases      0.556     0.634     0.592       385
+        cardiovascular diseases      0.657     0.784     0.714       610
+general pathological conditions      0.595     0.319     0.416       961
+
+                       accuracy                          0.607      2888
+                      macro avg      0.593     0.647     0.606      2888
+                   weighted avg      0.605     0.607     0.587      2888

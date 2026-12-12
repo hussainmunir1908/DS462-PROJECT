@@ -1,0 +1,11 @@
+validation perplexity: 29.2
+PROMPT: diabetes is a disease that
+  -> diabetes is a disease that affects the skin and other parts of the body. people with diabetes are at increased risk of developing diabetes and also with high blood pressure. the risk for diabetes is high, and people with diabetes who are
+PROMPT: patients with high blood pressure
+  -> patients with high blood pressure and elevated blood pressure in the patients with hypertension. the present study demonstrated that high blood pressure in patients with hypertension is a major cause in patients with a history of hypertension (hypertension). hypertension occurred in
+PROMPT: the most common symptoms of
+  -> the most common symptoms of syndrome.
+PROMPT: treatment of lung cancer
+  -> treatment of lung cancer. - certain factors affect prognosis (chance of recovery) and treatment options. - lung cancer. - lung cancer. - lung cancer. - lymph ducts. a blood test (a test in which tissue
+PROMPT: in this study we found that
+  -> in this study we found that is a factor in determining the of the risk of colorectal cancer. because the role of factors in our understanding of the and of the risk of colorectal cancer in an attempt to identify

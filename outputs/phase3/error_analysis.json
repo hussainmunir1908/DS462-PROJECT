@@ -1,0 +1,17 @@
+{
+ "base": {
+  "sentences": 33,
+  "supported": 0,
+  "unverified": 33,
+  "gold_miss_answers": []
+ },
+ "tuned": {
+  "sentences": 36,
+  "supported": 32,
+  "unverified": 0,
+  "gold_miss_answers": [
+   "Q04",
+   "Q08"
+  ]
+ }
+}

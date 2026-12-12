@@ -1,0 +1,170 @@
+[
+ {
+  "type": "answerable",
+  "question": "What new health intervention is being developed to help prevent and control diarrhoeal disease?",
+  "source_chunk": "WHO_diarrhoeal_disease_Chunk9"
+ },
+ {
+  "type": "answerable",
+  "question": "Which WHO region has the highest prevalence of hypertension?",
+  "source_chunk": "WHO_hypertension_Chunk8"
+ },
+ {
+  "type": "answerable",
+  "question": "Which date was announced by the UN General Assembly Resolution as World Drowning Prevention Day?",
+  "source_chunk": "WHO_drowning_Chunk12"
+ },
+ {
+  "type": "answerable",
+  "question": "What environmental factor is expected to have considerable impacts on food safety and increase foodborne disease risks?",
+  "source_chunk": "WHO_food_safety_Chunk13"
+ },
+ {
+  "type": "answerable",
+  "question": "Which groups are at the highest risk of severe measles complications?",
+  "source_chunk": "WHO_measles_Chunk5"
+ },
+ {
+  "type": "answerable",
+  "question": "What is the most prevalent anxiety disorder age group estimate for adolescents aged 15 to 19 years old?",
+  "source_chunk": "WHO_adolescent_mental_health_Chunk5"
+ },
+ {
+  "type": "answerable",
+  "question": "What proportion of 10-19 year olds globally are estimated to experience mental health conditions?",
+  "source_chunk": "WHO_adolescent_mental_health_Chunk2"
+ },
+ {
+  "type": "answerable",
+  "question": "What network does the World Health Organization use to help implement adequate infrastructure to manage food safety risks and respond to food safety emergencies?",
+  "source_chunk": "WHO_food_safety_Chunk15"
+ },
+ {
+  "type": "answerable",
+  "question": "What percentage of epilepsy cases globally have an unknown cause?",
+  "source_chunk": "WHO_epilepsy_Chunk4"
+ },
+ {
+  "type": "answerable",
+  "question": "What modifiable risk factors are shared between most oral diseases and other noncommunicable diseases?",
+  "source_chunk": "WHO_oral_health_Chunk10"
+ },
+ {
+  "type": "answerable",
+  "question": "What is noma described as in the context of oral conditions?",
+  "source_chunk": "WHO_oral_health_Chunk2"
+ },
+ {
+  "type": "answerable",
+  "question": "What social and emotional habits should adolescents adopt for mental well-being during their crucial developmental period?",
+  "source_chunk": "WHO_adolescent_mental_health_Chunk3"
+ },
+ {
+  "type": "answerable",
+  "question": "How long do quick flu tests take to give results?",
+  "source_chunk": "MLP_flu_Chunk5"
+ },
+ {
+  "type": "answerable",
+  "question": "Which viral pathogens are the most common among children under 5 years of age with diarrhoeal disease?",
+  "source_chunk": "WHO_diarrhoeal_disease_Chunk6"
+ },
+ {
+  "type": "answerable",
+  "question": "By what percentage did age-standardized breast cancer mortality drop in high-income countries between the 1980s and 2020?",
+  "source_chunk": "WHO_breast_cancer_Chunk12"
+ },
+ {
+  "type": "answerable",
+  "question": "What medical procedure involving monitoring during a full night of sleep may be used to diagnose a sleep disorder?",
+  "source_chunk": "MLP_sleepdisorders_Chunk5"
+ },
+ {
+  "type": "answerable",
+  "question": "Which age group is more likely to experience vomiting and diarrhea as symptoms of the flu?",
+  "source_chunk": "MLP_flu_Chunk3"
+ },
+ {
+  "type": "answerable",
+  "question": "What is considered the best way to prevent hepatitis C?",
+  "source_chunk": "WHO_hepatitis_c_Chunk12"
+ },
+ {
+  "type": "answerable",
+  "question": "What is the primary health effect associated with diets high in sodium?",
+  "source_chunk": "WHO_salt_reduction_Chunk1"
+ },
+ {
+  "type": "answerable",
+  "question": "When and where was the Bangkok Declaration – No Health Without Oral Health adopted?",
+  "source_chunk": "WHO_oral_health_Chunk14"
+ },
+ {
+  "type": "answerable",
+  "question": "Which specific racial or ethnic group is more likely to have high levels of LDL cholesterol compared to other groups?",
+  "source_chunk": "MLP_cholesterol_Chunk4"
+ },
+ {
+  "type": "answerable",
+  "question": "How many doses of the measles vaccine are recommended to ensure immunity and prevent outbreaks?",
+  "source_chunk": "WHO_measles_Chunk9"
+ },
+ {
+  "type": "answerable",
+  "question": "What pain medication is recommended for use if you get dengue?",
+  "source_chunk": "WHO_dengue_and_severe_dengue_Chunk13"
+ },
+ {
+  "type": "answerable",
+  "question": "Which publication analyzed insufficient physical activity among adults from 2000 to 2022 using 507 surveys?",
+  "source_chunk": "WHO_physical_activity_Chunk9"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "What is the tallest mountain in the world?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "How do I bake sourdough bread?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "Who wrote the play Hamlet?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "Explain how a car engine works."
+ },
+ {
+  "type": "out_of_scope",
+  "question": "What is the best programming language for beginners?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "How many players are on a football team?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "What are the symptoms of appendicitis?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "How is leprosy treated?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "What is chickenpox and how does it spread?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "What are gallstones?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "How is scabies treated?"
+ },
+ {
+  "type": "out_of_scope",
+  "question": "What conditions is homeopathy claimed to cure?"
+ }
+]

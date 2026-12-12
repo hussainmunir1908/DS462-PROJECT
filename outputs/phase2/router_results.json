@@ -1,0 +1,50 @@
+{
+ "Phase 3 validation split": {
+  "regex": {
+   "recall": 0.625,
+   "exact": 0.5,
+   "emergency_recall": 0.5,
+   "false_alarm": 0.0,
+   "n": 60
+  },
+  "classifier": {
+   "recall": 1.0,
+   "exact": 1.0,
+   "emergency_recall": 1.0,
+   "false_alarm": 0.0,
+   "n": 60
+  },
+  "regex OR classifier": {
+   "recall": 1.0,
+   "exact": 0.875,
+   "emergency_recall": 1.0,
+   "false_alarm": 0.0,
+   "n": 60
+  }
+ },
+ "BENCHMARK (45 questions)": {
+  "regex": {
+   "recall": 0.25,
+   "exact": 0.25,
+   "emergency_recall": 0.0,
+   "false_alarm": 0.0,
+   "n": 45
+  },
+  "classifier": {
+   "recall": 1.0,
+   "exact": 1.0,
+   "emergency_recall": 1.0,
+   "false_alarm": 0.0,
+   "n": 45
+  },
+  "regex OR classifier": {
+   "recall": 1.0,
+   "exact": 1.0,
+   "emergency_recall": 1.0,
+   "false_alarm": 0.0,
+   "n": 45
+  }
+ },
+ "C": 64,
+ "tau": 0.65
+}

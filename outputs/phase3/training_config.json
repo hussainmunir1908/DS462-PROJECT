@@ -1,0 +1,28 @@
+{
+ "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "quantization": "4-bit NF4 double-quant, bf16 compute",
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "lora_dropout": 0.05,
+ "target_modules": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "trainable_params": 18464768,
+ "total_params": 907081216,
+ "trainable_percent": 2.0356245586723736,
+ "learning_rate": 0.0002,
+ "epochs": 3,
+ "effective_batch_size": 16,
+ "optimizer": "paged_adamw_8bit",
+ "max_length": 1437,
+ "train_examples": 533,
+ "val_examples": 60,
+ "train_minutes": 51.62030320167541,
+ "peak_vram_gb": 3.310472011566162
+}

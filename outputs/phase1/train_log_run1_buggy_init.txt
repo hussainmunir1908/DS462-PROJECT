@@ -1,0 +1,71 @@
+===== encoder =====
+encoder parameters: 4,419,077
+epoch  1/10 train_loss=1.4580 val_loss=1.2274 train_acc=0.374 val_acc=0.510 [16s] gpu_peak=1.20GB  <- best
+epoch  2/10 train_loss=1.1789 val_loss=1.1274 train_acc=0.531 val_acc=0.552 [31s] gpu_peak=1.20GB  <- best
+epoch  3/10 train_loss=1.0810 val_loss=1.0591 train_acc=0.559 val_acc=0.576 [46s] gpu_peak=1.20GB  <- best
+epoch  4/10 train_loss=0.9952 val_loss=1.0022 train_acc=0.598 val_acc=0.606 [60s] gpu_peak=1.20GB  <- best
+epoch  5/10 train_loss=0.9451 val_loss=0.9914 train_acc=0.613 val_acc=0.616 [75s] gpu_peak=1.20GB  <- best
+epoch  6/10 train_loss=0.9060 val_loss=0.9870 train_acc=0.627 val_acc=0.607 [90s] gpu_peak=1.20GB  <- best
+epoch  7/10 train_loss=0.8817 val_loss=0.9814 train_acc=0.639 val_acc=0.612 [105s] gpu_peak=1.20GB  <- best
+epoch  8/10 train_loss=0.8512 val_loss=0.9860 train_acc=0.646 val_acc=0.625 [120s] gpu_peak=1.20GB
+epoch  9/10 train_loss=0.8345 val_loss=0.9877 train_acc=0.655 val_acc=0.611 [135s] gpu_peak=1.20GB
+epoch 10/10 train_loss=0.8241 val_loss=0.9878 train_acc=0.659 val_acc=0.619 [151s] gpu_peak=1.20GB
+TEST accuracy = 0.5793
+                                 precision    recall  f1-score   support
+
+                      neoplasms      0.660     0.815     0.729       633
+      digestive system diseases      0.525     0.418     0.466       299
+        nervous system diseases      0.539     0.504     0.521       385
+        cardiovascular diseases      0.640     0.726     0.680       610
+general pathological conditions      0.484     0.411     0.445       961
+
+                       accuracy                          0.579      2888
+                      macro avg      0.570     0.575     0.568      2888
+                   weighted avg      0.567     0.579     0.569      2888
+
+[[516  15  22   7  73]
+ [ 40 125   5  13 116]
+ [ 43   3 194  30 115]
+ [ 15  10  25 443 117]
+ [168  85 114 199 395]]
+[0] Obstructive sleep apnea following topical oropharyngeal anesthesia in loud snorers. Previous studies support the presence of an upper airway reflex mechanism th...
+    true: nervous system diseases | predicted: general pathological conditions (confidence 0.49) WRONG
+[1] Neutrophil function and pyogenic infections in bone marrow transplant recipients. In a consecutive entry trial, the incidence and time course of decreased neutr...
+    true: general pathological conditions | predicted: neoplasms (confidence 0.49) WRONG
+[2] A phase II study of combined methotrexate and teniposide infusions prior to reinduction therapy in relapsed childhood acute lymphoblastic leukemia: a Pediatric ...
+    true: general pathological conditions | predicted: neoplasms (confidence 0.79) WRONG
+[3] Flow cytometric DNA analysis of parathyroid tumors. Implication of aneuploidy for pathologic and biologic classification. The previous cytometric studies on par...
+    true: neoplasms | predicted: neoplasms (confidence 0.83) OK
+[4] Paraneoplastic vasculitic neuropathy: a treatable neuropathy. Paraneoplastic vasculitic neuropathy has been recently described. We report the first case of this...
+    true: cardiovascular diseases | predicted: neoplasms (confidence 0.80) WRONG
+[5] Treatment of childhood angiomatous diseases with recombinant interferon alfa-2a. A heterogeneous group of five patients with progressive, invasive angiomatous d...
+    true: neoplasms | predicted: neoplasms (confidence 0.73) OK
+===== decoder =====
+train windows=28623 val windows=2519
+decoder parameters: 5,209,600
+epoch  1/8 train_loss=39.7668 val_loss=6.9217 train_acc=0.026 val_acc=0.067 [29s] gpu_peak=1.37GB  <- best
+epoch  2/8 train_loss=7.7444 val_loss=6.5499 train_acc=0.050 val_acc=0.092 [58s] gpu_peak=1.37GB  <- best
+epoch  3/8 train_loss=7.0796 val_loss=6.2736 train_acc=0.071 val_acc=0.105 [86s] gpu_peak=1.37GB  <- best
+epoch  4/8 train_loss=6.5506 val_loss=6.1167 train_acc=0.095 val_acc=0.123 [115s] gpu_peak=1.37GB  <- best
+epoch  5/8 train_loss=6.2476 val_loss=6.0191 train_acc=0.114 val_acc=0.131 [143s] gpu_peak=1.37GB  <- best
+epoch  6/8 train_loss=6.0812 val_loss=5.9609 train_acc=0.125 val_acc=0.135 [171s] gpu_peak=1.37GB  <- best
+epoch  7/8 train_loss=5.9827 val_loss=5.9177 train_acc=0.132 val_acc=0.139 [200s] gpu_peak=1.37GB  <- best
+epoch  8/8 train_loss=5.9217 val_loss=5.8888 train_acc=0.136 val_acc=0.142 [228s] gpu_peak=1.37GB  <- best
+best validation perplexity = 361.0
+validation perplexity: 361.0
+PROMPT: diabetes is a disease that
+  -> diabetes is a disease that the human of people with) and a significant for the. a, and a fraction. the. this - of the body, one -), and the body
+PROMPT: patients with high blood pressure
+  -> patients with high blood pressure to the. we with the blood in the blood that. (,. a sign - 1 1 of. however, and - year, of was not
+PROMPT: the most common symptoms of
+  -> the most common symptoms of the body of the. in your, and of a (p = = the most is a of the, the% of of patients with of a
+PROMPT: treatment of lung cancer
+  -> treatment of lung cancer. these to in an and. -). the. the in the the). the brain and that in the condition. and the.
+PROMPT: in this study we found that
+  -> in this study we found that were the. in the patients with the the condition. it is that in the - in a in the in all patients with the (. of the
+===== seq2seq =====
+seq2seq parameters: 7,578,624
+epoch  1/20 train_loss=91.9716 val_loss=13.9261 train_acc=0.026 val_acc=0.057 [17s] gpu_peak=1.28GB  <- best
+epoch  2/20 train_loss=11.2902 val_loss=8.1105 train_acc=0.060 val_acc=0.109 [34s] gpu_peak=1.28GB  <- best
+epoch  3/20 train_loss=8.4227 val_loss=6.8956 train_acc=0.080 val_acc=0.138 [51s] gpu_peak=1.28GB  <- best
+ALLDONE

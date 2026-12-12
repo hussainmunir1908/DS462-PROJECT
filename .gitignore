@@ -1,0 +1,17 @@
+# secrets and environments
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# caches and regenerable artefacts
+data/cache/
+data/raw/
+*.emb.npy
+outputs/phase3/checkpoints/
+outputs/install_torch.log
+
+# not part of the repository
+report/
+docs/
+DS-462_GenAI_Project_Handout.pdf

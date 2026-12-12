@@ -1,0 +1,439 @@
+[
+ {
+  "source_chunk": "WHO_malaria_Chunk5",
+  "doc": "WHO_malaria",
+  "section": "Key facts",
+  "question": "What are the two core interventions of vector control for malaria?",
+  "evidence": "The 2 core interventions are insecticide-treated nets (ITNs) and indoor residual spraying (IRS).",
+  "reference": "The two core interventions of vector control are insecticide-treated nets (ITNs) and indoor residual spraying (IRS).",
+  "gold_chunks": [
+   "WHO_malaria_Chunk5"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_road_traffic_injuries_Chunk14",
+  "doc": "WHO_road_traffic_injuries",
+  "section": "WHO response",
+  "question": "What is the aim of the United Nations Decade of Action for Road Safety 2021–2030?",
+  "evidence": "WHO serves as the secretariat for the United Nations Decade of Action for Road Safety 2021–2030, which aims to reduce road traffic deaths and injuries by at least 50% by 2030.",
+  "reference": "The United Nations Decade of Action for Road Safety 2021–2030 aims to reduce road traffic deaths and injuries by at least 50% by 2030.",
+  "gold_chunks": [
+   "WHO_road_traffic_injuries_Chunk14"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_migraine_Chunk2",
+  "doc": "MLP_migraine",
+  "section": "What causes migraines?",
+  "question": "What do researchers believe is the cause of migraines?",
+  "evidence": "Researchers believe that migraine has a genetic cause.",
+  "reference": "Researchers believe that migraines have a genetic cause.",
+  "gold_chunks": [
+   "MLP_migraine_Chunk2"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_cervical_cancer_Chunk1",
+  "doc": "WHO_cervical_cancer",
+  "section": "Key facts",
+  "question": "How many times more likely are women living with HIV to develop cervical cancer compared to women without HIV?",
+  "evidence": "Women living with HIV are 6 times more likely to develop cervical cancer compared to women without HIV.",
+  "reference": "Women living with HIV have a six times higher likelihood of developing cervical cancer than women without HIV.",
+  "gold_chunks": [
+   "WHO_cervical_cancer_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_vaccines_Chunk6",
+  "doc": "MLP_vaccines",
+  "section": "What is community immunity?",
+  "question": "Why are newborn babies unable to receive certain vaccines?",
+  "evidence": "And newborn babies are too young to get some vaccines.",
+  "reference": "Newborn babies cannot get some vaccines because they are too young.",
+  "gold_chunks": [
+   "MLP_vaccines_Chunk6"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_obesity_and_overweight_Chunk2",
+  "doc": "WHO_obesity_and_overweight",
+  "section": "Overview",
+  "question": "How is a diagnosis of overweight or obesity made using body mass index?",
+  "evidence": "A diagnosis of overweight or obesity is made by measuring a person’s weight and height and by calculating their body mass index (BMI): weight (kg)/height² (m²).",
+  "reference": "A diagnosis of overweight or obesity is made by measuring a person's weight and height and calculating their body mass index (BMI) as weight in kilograms divided by height in meters squared.",
+  "gold_chunks": [
+   "WHO_obesity_and_overweight_Chunk2"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_allergy_Chunk1",
+  "doc": "MLP_allergy",
+  "section": "Summary",
+  "question": "What is anaphylaxis in the context of allergies?",
+  "evidence": "Anaphylaxis is a severe reaction that can be life-threatening.",
+  "reference": "Anaphylaxis is a severe and potentially life-threatening allergic reaction.",
+  "gold_chunks": [
+   "MLP_allergy_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_healthy_diet_Chunk3",
+  "doc": "WHO_healthy_diet",
+  "section": "Carbohydrates",
+  "question": "What percentage of total daily energy should unrefined carbohydrates represent for most people in a healthy diet?",
+  "evidence": "Carbohydrates provide the primary energy source for the body. The amount of carbohydrate in the diet can vary and although low and very low carbohydrate diets are used to treat certain conditions, for most people a variety of unrefined carbohydrates should represent a significant portion of the diet, approximately 45–75% of total daily energy.",
+  "reference": "For most people, unrefined carbohydrates should make up approximately 45% to 75% of their total daily energy intake.",
+  "gold_chunks": [
+   "WHO_healthy_diet_Chunk3"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_malaria_Chunk1",
+  "doc": "WHO_malaria",
+  "section": "Key facts",
+  "question": "What are the mild symptoms of malaria?",
+  "evidence": "Mild symptoms are fever, chills and headache.",
+  "reference": "The mild symptoms of malaria include fever, chills, and headache.",
+  "gold_chunks": [
+   "WHO_malaria_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_poliomyelitis_Chunk2",
+  "doc": "WHO_poliomyelitis",
+  "section": "Key facts",
+  "question": "What resolution did the World Health Assembly adopt in 1988 regarding polio?",
+  "evidence": "In 1988, the World Health Assembly adopted a resolution for the worldwide eradication of polio, marking the launch of the Global Polio Eradication Initiative (GPEI), a unique global public-private partnership.",
+  "reference": "In 1988, the World Health Assembly adopted a resolution aimed at the worldwide eradication of polio, which launched the Global Polio Eradication Initiative.",
+  "gold_chunks": [
+   "WHO_poliomyelitis_Chunk1",
+   "WHO_poliomyelitis_Chunk2"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_heartdiseases_Chunk2",
+  "doc": "MLP_heartdiseases",
+  "section": "What are the types of heart disease?",
+  "question": "What is the most common type of heart disease?",
+  "evidence": "Coronary artery disease (also called coronary heart disease) is the most common type of heart disease.",
+  "reference": "Coronary artery disease, also known as coronary heart disease, is the most common type of heart disease.",
+  "gold_chunks": [
+   "MLP_heartdiseases_Chunk2"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_kidneydiseases_Chunk1",
+  "doc": "MLP_kidneydiseases",
+  "section": "Summary",
+  "question": "What structures inside each kidney filter your blood?",
+  "evidence": "Inside each kidney there are about a million tiny structures called nephrons.",
+  "reference": "About a million tiny structures called nephrons inside each kidney filter your blood.",
+  "gold_chunks": [
+   "MLP_kidneydiseases_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_chronic_obstructive_pulmonary_disease_Chunk7",
+  "doc": "WHO_chronic_obstructive_pulmonary_disease",
+  "section": "Living with COPD",
+  "question": "What are the recommended vaccinations to protect against lung infections for people with chronic obstructive pulmonary disease?",
+  "evidence": "Get a flu vaccine every year. Get the pneumonia vaccine. Get all available COVID-19 vaccines and make sure you have had the latest boosters.",
+  "reference": "People with chronic obstructive pulmonary disease should get an annual flu vaccine, the pneumonia vaccine, and all available COVID-19 vaccines including the latest boosters.",
+  "gold_chunks": [
+   "WHO_chronic_obstructive_pulmonary_disease_Chunk7"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_antimicrobial_resistance_Chunk11",
+  "doc": "WHO_antimicrobial_resistance",
+  "section": "WHO response",
+  "question": "What United Nations organizations work closely with the World Health Organization in a coordinated One Health approach under the Global action plan on antimicrobial resistance?",
+  "evidence": "WHO works closely with the Food and Agriculture Organization (FAO) of the United Nations, the United Nations Environment Programme (UNEP) and the World Organisation for Animal Health (WOAH), together called the Quadripartite, in a coordinated One Health approach to achieve the goals and objectives of the GAP-AMR.",
+  "reference": "The World Health Organization works with the Food and Agriculture Organization, the United Nations Environment Programme, and the World Organisation for Animal Health, collectively known as the Quadripartite.",
+  "gold_chunks": [
+   "WHO_antimicrobial_resistance_Chunk11",
+   "WHO_antimicrobial_resistance_Chunk12"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_influenza_Chunk9",
+  "doc": "WHO_influenza",
+  "section": "Prevention",
+  "question": "Which specific groups of people are recommended to receive an annual influenza vaccination?",
+  "evidence": "Annual vaccination is recommended for: children aged 6 months to 5 years people with chronic medical conditions",
+  "reference": "Annual influenza vaccination is recommended for children aged 6 months to 5 years and people with chronic medical conditions.",
+  "gold_chunks": [
+   "WHO_influenza_Chunk9"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_antimicrobial_resistance_Chunk10",
+  "doc": "WHO_antimicrobial_resistance",
+  "section": "Drug resistance in parasites",
+  "question": "What is the recommended first-line treatment for uncomplicated Plasmodium falciparum malaria?",
+  "evidence": "Artemisinin-based combination therapies (ACTs) are the recommended first-line treatment for uncomplicated Plasmodium falciparum malaria.",
+  "reference": "Artemisinin-based combination therapies (ACTs) are recommended as the first-line treatment for uncomplicated Plasmodium falciparum malaria.",
+  "gold_chunks": [
+   "WHO_antimicrobial_resistance_Chunk10"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_cholera_Chunk2",
+  "doc": "WHO_cholera",
+  "section": "Key facts",
+  "question": "How long after infection do symptoms of cholera typically appear?",
+  "evidence": "Symptoms appear 12 hours to 5 days after infection.",
+  "reference": "Symptoms of cholera generally appear between 12 hours and 5 days after infection.",
+  "gold_chunks": [
+   "WHO_cholera_Chunk2"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_falls_Chunk10",
+  "doc": "WHO_falls",
+  "section": "For older people in residential care or hospitals",
+  "question": "Should routine vitamin D supplementation be used as a general fall-prevention strategy for all older adults?",
+  "evidence": "Routine vitamin D supplementation should not be presented as a general fall-prevention strategy for all older adults.",
+  "reference": "No, routine vitamin D supplementation should not be presented as a general fall-prevention strategy for all older adults.",
+  "gold_chunks": [
+   "WHO_falls_Chunk10"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_falls_Chunk1",
+  "doc": "WHO_falls",
+  "section": "Key facts",
+  "question": "What percentage of estimated fall deaths in 2023 occurred among adults aged 60 years and older according to WHO?",
+  "evidence": "About 71% of the estimated fall deaths in 2023 occurred among adults aged 60 years and older.",
+  "reference": "Approximately 71% of the estimated fall deaths in 2023 happened among adults aged 60 years and older.",
+  "gold_chunks": [
+   "WHO_falls_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_backpain_Chunk1",
+  "doc": "MLP_backpain",
+  "section": "Summary",
+  "question": "How long does acute back pain usually last?",
+  "evidence": "Acute back pain comes on suddenly and usually lasts from a few days to a few weeks.",
+  "reference": "Acute back pain typically lasts from a few days to a few weeks.",
+  "gold_chunks": [
+   "MLP_backpain_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_malaria_Chunk7",
+  "doc": "WHO_malaria",
+  "section": "Key facts",
+  "question": "For how many weeks after the last possible exposure to malaria infection should prophylactic drugs be continued?",
+  "evidence": "All prophylactic drugs should be taken on schedule for the duration of the stay in the malaria risk area and should be continued for 4 weeks after the last possible exposure to infection since parasites may still emerge from the liver during this period.",
+  "reference": "Prophylactic drugs should be continued for 4 weeks after the last possible exposure to malaria infection because parasites may still emerge from the liver during this time.",
+  "gold_chunks": [
+   "WHO_malaria_Chunk6",
+   "WHO_malaria_Chunk7"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_copd_Chunk7",
+  "doc": "MLP_copd",
+  "section": "What are the treatments for COPD?",
+  "question": "What is considered the most important step a smoker can take to treat chronic obstructive pulmonary disease?",
+  "evidence": "Quitting smoking if you are a smoker. This is the most important step you can take to treat COPD.",
+  "reference": "Quitting smoking is the most important step a smoker can take to treat COPD.",
+  "gold_chunks": [
+   "MLP_copd_Chunk7"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_mental_disorders_Chunk10",
+  "doc": "WHO_mental_disorders",
+  "section": "Risk factors",
+  "question": "Which adverse circumstances place individuals at a higher risk for mental health issues?",
+  "evidence": "Although most people are resilient, people who are exposed to adverse circumstances – including poverty, violence, disability, and inequality – are at higher risk.",
+  "reference": "People exposed to poverty, violence, disability, and inequality are at a higher risk for mental health problems.",
+  "gold_chunks": [
+   "WHO_mental_disorders_Chunk10"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_hepatitis_b_Chunk4",
+  "doc": "WHO_hepatitis_b",
+  "section": "Overview",
+  "question": "What was the proportion of children under 5 years of age chronically infected with hepatitis B in 2019 according to WHO estimates?",
+  "evidence": "According to latest WHO estimates, the proportion of children under 5 years of age chronically infected with hepatitis B dropped to just under 1% in 2019 down from around 5% in the pre-vaccine era ranging from the 1980s to the early 2000s.",
+  "reference": "In 2019, the proportion of children under 5 chronically infected with hepatitis B dropped to just under 1%.",
+  "gold_chunks": [
+   "WHO_hepatitis_b_Chunk4"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_migraine_Chunk4",
+  "doc": "MLP_migraine",
+  "section": "What are the symptoms of migraines?",
+  "question": "What early signs and symptoms can occur during the prodrome phase of migraines?",
+  "evidence": "You have early signs and symptoms, such as food cravings, unexplained mood changes, uncontrollable yawning, fluid retention, and increased urination.",
+  "reference": "During the prodrome phase of migraines, early signs and symptoms include food cravings, unexplained mood changes, uncontrollable yawning, fluid retention, and increased urination.",
+  "gold_chunks": [
+   "MLP_migraine_Chunk4"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_cholera_Chunk4",
+  "doc": "WHO_cholera",
+  "section": "Key facts",
+  "question": "How is the confirmation of probable cholera outbreaks achieved?",
+  "evidence": "confirmation requires laboratory testing by culture, seroagglutination or polymerase chain reaction (PCR).",
+  "reference": "Confirmation of probable cholera outbreaks requires laboratory testing by culture, seroagglutination, or polymerase chain reaction (PCR).",
+  "gold_chunks": [
+   "WHO_cholera_Chunk4",
+   "WHO_cholera_Chunk5"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_migraine_Chunk8",
+  "doc": "MLP_migraine",
+  "section": "How are migraines treated?",
+  "question": "What natural treatments or supplements are mentioned as potentially helping to prevent migraines?",
+  "evidence": "Certain natural treatments, such as riboflavin (vitamin B2) and coenzyme Q10, may help prevent migraines.",
+  "reference": "Natural treatments such as riboflavin (vitamin B2), coenzyme Q10, magnesium (if levels are low), and the herb butterbur may help prevent migraines.",
+  "gold_chunks": [
+   "MLP_migraine_Chunk8"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_influenza_Chunk8",
+  "doc": "WHO_influenza",
+  "section": "Treatment",
+  "question": "Which age group of children is included among those at high risk for influenza who should be treated with antiviral medications?",
+  "evidence": "They include people who are: children under 59 months of age living with other chronic illnesses living with suppressed immune systems due to HIV or other conditions.",
+  "reference": "Children under 59 months of age are included among those at high risk for influenza who should be treated with antiviral medications as soon as possible.",
+  "gold_chunks": [
+   "WHO_influenza_Chunk8"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_healthy_diet_Chunk23",
+  "doc": "WHO_healthy_diet",
+  "section": "WHO response",
+  "question": "What action package offered by WHO provides a roadmap to eliminate industrial trans fats?",
+  "evidence": "The REPLACE action package offers a roadmap to eliminate industrial trans fats and has already helped protect more than 50% of the global population.",
+  "reference": "The REPLACE action package offers a roadmap to eliminate industrial trans fats.",
+  "gold_chunks": [
+   "WHO_healthy_diet_Chunk23"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_hiv_aids_Chunk2",
+  "doc": "WHO_hiv_aids",
+  "section": "Overview",
+  "question": "What specific cells of the body does HIV target, which weakens the immune system?",
+  "evidence": "HIV targets the body’s white blood cells, weakening the immune system.",
+  "reference": "HIV targets the body's white blood cells, which weakens the immune system.",
+  "gold_chunks": [
+   "WHO_hiv_aids_Chunk2"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_dehydration_Chunk6",
+  "doc": "MLP_dehydration",
+  "section": "Can dehydration be prevented?",
+  "question": "What types of drinks should be avoided to help prevent dehydration?",
+  "evidence": "Avoid drinks that have sugar and caffeine.",
+  "reference": "To prevent dehydration, you should avoid drinks that contain sugar and caffeine.",
+  "gold_chunks": [
+   "MLP_dehydration_Chunk6"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_cardiovascular_diseases_Chunk5",
+  "doc": "WHO_cardiovascular_diseases",
+  "section": "Symptoms of heart attacks and strokes",
+  "question": "What is reported as the most common symptom of a stroke?",
+  "evidence": "The most common symptom of a stroke is sudden weakness of the face, arm, or leg, most often on one side of the body.",
+  "reference": "The most common symptom of a stroke is sudden weakness in the face, arm, or leg, typically occurring on one side of the body.",
+  "gold_chunks": [
+   "WHO_cardiovascular_diseases_Chunk5"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_immunization_coverage_Chunk9",
+  "doc": "WHO_immunization_coverage",
+  "section": "Global immunization coverage 2025",
+  "question": "What are rotaviruses known to be the most common cause of in young children worldwide?",
+  "evidence": "Rotaviruses are the most common cause of severe diarrhoeal disease in young children throughout the world.",
+  "reference": "Rotaviruses are the leading cause of severe diarrhoeal disease among young children globally.",
+  "gold_chunks": [
+   "WHO_immunization_coverage_Chunk8",
+   "WHO_immunization_coverage_Chunk9"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "MLP_obesity_Chunk1",
+  "doc": "MLP_obesity",
+  "section": "What is obesity?",
+  "question": "What Body Mass Index (BMI) threshold defines severe obesity in adults?",
+  "evidence": "Severe obesity is having a BMI of 40 or higher.",
+  "reference": "An adult is considered to have severe obesity if they have a Body Mass Index of 40 or higher.",
+  "gold_chunks": [
+   "MLP_obesity_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_anaemia_Chunk1",
+  "doc": "WHO_anaemia",
+  "section": "Overview",
+  "question": "What physiological condition defines anaemia?",
+  "evidence": "Anaemia is a condition in which the number of red blood cells or the haemoglobin concentration within them is lower than normal.",
+  "reference": "Anaemia is defined as a condition where the number of red blood cells or the concentration of haemoglobin within them falls below normal levels.",
+  "gold_chunks": [
+   "WHO_anaemia_Chunk1"
+  ],
+  "evidence_found": true
+ },
+ {
+  "source_chunk": "WHO_sexually_transmitted_infections_Chunk1",
+  "doc": "WHO_sexually_transmitted_infections",
+  "section": "Key facts",
+  "question": "How many curable sexually transmitted infections are acquired worldwide every day among people aged 15 to 49 years?",
+  "evidence": "More than 1 million curable sexually transmitted infections (STIs) are acquired every day worldwide in people 15–49 years old, the majority of which are asymptomatic.",
+  "reference": "More than 1 million curable sexually transmitted infections are acquired daily worldwide by individuals aged 15 to 49.",
+  "gold_chunks": [
+   "WHO_sexually_transmitted_infections_Chunk1"
+  ],
+  "evidence_found": true
+ }
+]

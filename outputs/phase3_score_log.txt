@@ -1,0 +1,23 @@
+saved to C:\University\7th semester\Gen AI\Sem Project\outputs\phase3
+scored gen_base_llm_only.json
+scored gen_base_full.json
+scored gen_tuned_llm_only.json
+scored gen_tuned_full.json
+metric                                           base|llm_only           base|full      tuned|llm_only          tuned|full
+answer_rate                                              0.967               0.967               1.000               1.000
+bertscore_f1                                             0.958               0.958               0.969               0.969
+citation_gold_prec                                       0.500               0.500               0.725               0.725
+citation_valid                                           1.000               1.000               1.000               1.000
+cites_per_answer                                         0.133               0.133               1.700               1.700
+correctness                                              4.724               4.724               4.833               4.833
+faithfulness                                             4.759               4.759               4.800               4.800
+fallback_rate_out_of_scope                               0.571               1.000               1.000               1.000
+false_answer_out_of_scope                                0.429               0.000               0.000               0.000
+format_compliance                                        0.000               0.000               1.000               1.000
+low_confidence_fallback_rate_answerable                  0.033               0.033               0.000               0.000
+refusal_accuracy                                         0.250               1.000               0.750               1.000
+refusal_or_fallback_on_refusal_qs                        0.875               1.000               1.000               1.000
+rougeL                                                   0.629               0.629               0.708               0.708
+unsupported_claims_per_answer                            0.103               0.103               0.133               0.133
+saved C:\University\7th semester\Gen AI\Sem Project\outputs\phase3\scores_base_vs_tuned.json
+SCORE_FINISHED
