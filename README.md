@@ -48,7 +48,7 @@ Base vs. fine-tuned on the 45 benchmark questions (model alone = router and thre
 | Faithfulness / correctness (Gemini judge, 1-5) | 4.76 / 4.72 | 4.80 / 4.83 |
 | Refusal accuracy, model alone / full system | 0.25 / 1.00 | 0.75 / 1.00 |
 | Out-of-scope fallback, model alone / full system | 0.57 / 1.00 | 1.00 / 1.00 |
-| NLI-supported cited sentences | none cited | 0.89 (32/36) |
+| NLI-supported cited sentences | none cited | 0.92 (33/36) |
 
 ![Base vs fine-tuned](assets/comparison.png)
 
@@ -119,7 +119,7 @@ python phase2_rag/score_generation.py base tuned ; python phase3_peft/analyze_fa
 ## Data sources and references
 WHO fact sheets (who.int) and MedlinePlus (medlineplus.gov, NIH) - public pages, used for education only. Medical abstracts: TimSchopf/medical_abstracts
 (CC BY-SA 3.0). MedQuAD (Ben Abacha & Demner-Fushman, 2019) for decoder language-model text. Architecture references: Vaswani et al. 2017,
-Harvard "Annotated Transformer", Karpathy minGPT. Models: Qwen2.5-1.5B-Instruct, BAAI/bge-small-en-v1.5, cross-encoder/nli-deberta-v3-small.
+Harvard "Annotated Transformer", Karpathy minGPT. Models: Qwen2.5-1.5B-Instruct, BAAI/bge-small-en-v1.5, cross-encoder/nli-deberta-v3-base.
 
 ## Known limitations
 The sources are web pages (not PDFs), so page numbers are virtual; the CDC site could not be scraped; the Phase 1 encoder-decoder task is abstract -> headline

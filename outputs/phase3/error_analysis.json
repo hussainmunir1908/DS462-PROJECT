@@ -7,7 +7,7 @@
  },
  "tuned": {
   "sentences": 36,
-  "supported": 32,
+  "supported": 33,
   "unverified": 0,
   "gold_miss_answers": [
    "Q04",

@@ -1,6 +1,6 @@
 """Bonus: automated claim-level citation verification.
 
-For every sentence of an answer we take the passage(s) it cites (as short sentence windows) and ask an NLI model (cross-encoder/nli-deberta-v3-small):
+For every sentence of an answer we take the passage(s) it cites (as short sentence windows) and ask an NLI model (cross-encoder/nli-deberta-v3-base):
   "does the cited passage ENTAIL this sentence?"   premise = passage, hypothesis = sentence (citation tags removed)
 A sentence is `supported` if the best entailment probability over its cited passages >= 0.5.
 Sentences with no citation, or citing an id that was not retrieved, are flagged as `unverified`.
@@ -9,13 +9,27 @@ import re
 from functools import lru_cache
 
 CITE = re.compile(r"\[([A-Za-z0-9_\-]+_Chunk\d+)\]")
-NLI_MODEL = "cross-encoder/nli-deberta-v3-small"          # output order: contradiction, entailment, neutral
+NLI_MODEL = "cross-encoder/nli-deberta-v3-base"          # output order: contradiction, entailment, neutral
 
 
 @lru_cache(maxsize=1)
 def _nli():
     from sentence_transformers import CrossEncoder
     return CrossEncoder(NLI_MODEL, device="cpu")
+
+
+RELATED_SIM, RELATED_CONTRA = 0.84, 0.3        # bge-small cosine and max contradiction probability (chosen on 108 test sentences)
+
+
+@lru_cache(maxsize=1)
+def _embedder():
+    from sentence_transformers import SentenceTransformer
+    return SentenceTransformer("BAAI/bge-small-en-v1.5", device="cpu")
+
+
+def _similarity(claim, windows):
+    e = _embedder().encode([claim] + windows, normalize_embeddings=True)
+    return float((e[1:] @ e[0]).max())
 
 
 def _windows(passage, size=2):
@@ -43,10 +57,17 @@ def verify_answer(answer, chunk_text, threshold=0.5):
         # NLI models are trained on short premises and fail on 150-word passages, so compare the claim with short
         # windows (1-2 consecutive sentences) of every cited passage and keep the best entailment probability.
         pairs = [(w, claim) for i in valid for w in _windows(chunk_text[i])]
-        logits = _nli().predict(pairs, apply_softmax=True, batch_size=32)
-        p = float(np.max(np.asarray(logits)[:, 1]))
-        out.append({"sentence": claim, "cited": ids, "entailment": p,
-                    "status": "supported" if p >= threshold else "NOT supported by cited passage"})
+        probs = np.asarray(_nli().predict(pairs, apply_softmax=True, batch_size=32))
+        p = float(probs[:, 1].max())
+        if p >= threshold:
+            status = "supported"
+        elif _similarity(claim, [w for i in valid for w in _windows(chunk_text[i], 3)]) >= RELATED_SIM and probs[:, 0].max() < RELATED_CONTRA:
+            # NLI did not confirm it, but the wording is very close to the cited text and nothing contradicts it
+            # (typical for paraphrases of lists). NOT counted as supported: a hallucination can score high here too.
+            status = "related to cited passage (check source)"
+        else:
+            status = "NOT supported by cited passage"
+        out.append({"sentence": claim, "cited": ids, "entailment": p, "status": status})
     return out
 
 

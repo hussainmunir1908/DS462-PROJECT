@@ -49,7 +49,10 @@ def ask(question, model_choice, top_k, mode, threshold, use_router, do_verify):
     rows = []
     if do_verify and res["status"] == "answered":
         ctx = {h["chunk_id"]: h["text"] for h in res["hits"]}
-        rows = [[v["sentence"][:140], ", ".join(v["cited"]), f"{v['entailment']:.2f}", v["status"]] for v in verify_answer(res["raw"], ctx)]
+        verdict = {"supported": "supported", "related to cited passage (check source)": "related - check source",
+                   "NOT supported by cited passage": "not confirmed by NLI"}
+        rows = [[v["sentence"][:140], ", ".join(v["cited"]), f"{v['entailment']:.2f}", verdict.get(v["status"], v["status"])]
+                for v in verify_answer(res["raw"], ctx)]
     sources = "\n\n".join(f"**[{h['chunk_id']}]**  {h['title']} — *{h['section']}* (page {h['page']}, {h['source_org']})  \n"
                           f"cosine similarity = {h['dense_score']:.3f}  \n{h['text'][:500]}…" for h in res["hits"])
     st = STATUS.get(res["status"], ("info", res["status"]))
@@ -115,6 +118,8 @@ with gr.Blocks(title="Patient-Safe Health Q&A") as demo:
             status = gr.HTML(badge(IDLE))
             answer = gr.Textbox(label="answer", lines=9, interactive=False)
             verify_tbl = gr.Dataframe(headers=["sentence", "cited", "entailment", "verdict"], label="claim-level citation check (NLI)", wrap=True)
+            gr.HTML('<div class="foot" style="text-align:left">supported = the NLI model confirms it. related = wording is very close to the cited text '
+                    'but NLI could not confirm it (paraphrases and lists). not confirmed = no match found. Neither of the last two proves the answer wrong; read the source to be sure.</div>')
         with gr.Column(scale=2):
             model = gr.Radio(MODEL_CHOICES, value=MODEL_CHOICES[0], label="model")
             mode = gr.Dropdown(["hybrid", "dense", "bm25"], value="hybrid", label="retrieval mode")
