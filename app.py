@@ -30,6 +30,12 @@ STATUS = {"answered": ("ok", "[ OK ]  ANSWERED FROM SOURCES"),
           "retrieved_only": ("info", "[ i ]  RETRIEVAL ONLY")}
 NO_CITES = ("nocite", "[ ! ]  ANSWERED WITHOUT CITATIONS - NOT VERIFIABLE AGAINST THE SOURCES")
 IDLE = ("idle", "[   ]  WAITING FOR A QUESTION")
+THINKING = ("busy", "[ ... ]  RETRIEVING SOURCES AND WRITING THE ANSWER")
+
+
+def start():
+    """Shown immediately when a question is submitted (replaces Gradio's progress bar / time estimate)."""
+    return badge(THINKING), "", [], ""
 
 
 def badge(kind_label):
@@ -51,7 +57,7 @@ def ask(question, model_choice, top_k, mode, threshold, use_router, do_verify):
         ctx = {h["chunk_id"]: h["text"] for h in res["hits"]}
         verdict = {"supported": "supported", "related to cited passage (check source)": "related - check source",
                    "NOT supported by cited passage": "not confirmed by NLI"}
-        rows = [[v["sentence"][:140], ", ".join(v["cited"]), f"{v['entailment']:.2f}", verdict.get(v["status"], v["status"])]
+        rows = [[v["sentence"][:230],", ".join(v["cited"]), f"{v['entailment']:.2f}", verdict.get(v["status"], v["status"])]
                 for v in verify_answer(res["raw"], ctx)]
     sources = "\n\n".join(f"**[{h['chunk_id']}]**  {h['title']} — *{h['section']}* (page {h['page']}, {h['source_org']})  \n"
                           f"cosine similarity = {h['dense_score']:.3f}  \n{h['text'][:500]}…" for h in res["hits"])
@@ -93,6 +99,8 @@ footer { display: none !important; }
 @keyframes blink { 50% { opacity: 0; } }
 .status { border: 2px solid #1d1a16; padding: 10px 14px; font-weight: 700; letter-spacing: .5px; font-size: 14px; box-shadow: 3px 3px 0 #1d1a16; }
 .status.idle  { background: #ece3c8; color: #6b6354; }
+.status.busy  { background: #ece3c8; animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { background: #f3d98b; } }
 .status.ok    { background: #cfe6c1; }
 .status.warn  { background: #f3d98b; }
 .status.nocite{ background: #f3b98b; }
@@ -117,7 +125,8 @@ with gr.Blocks(title="Patient-Safe Health Q&A") as demo:
             btn = gr.Button("ASK", variant="primary")
             status = gr.HTML(badge(IDLE))
             answer = gr.Textbox(label="answer", lines=9, interactive=False)
-            verify_tbl = gr.Dataframe(headers=["sentence", "cited", "entailment", "verdict"], label="claim-level citation check (NLI)", wrap=True)
+            verify_tbl = gr.Dataframe(headers=["sentence", "cited", "score", "verdict"], label="claim-level citation check (NLI)", wrap=True,
+                                  column_widths=["44%", "24%", "12%", "20%"], max_height=320)
             gr.HTML('<div class="foot" style="text-align:left">supported = the NLI model confirms it. related = wording is very close to the cited text '
                     'but NLI could not confirm it (paraphrases and lists). not confirmed = no match found. Neither of the last two proves the answer wrong; read the source to be sure.</div>')
         with gr.Column(scale=2):
@@ -131,8 +140,9 @@ with gr.Blocks(title="Patient-Safe Health Q&A") as demo:
         sources = gr.Markdown()
     inputs = [q, model, topk, mode, thr, router, ver]
     outputs = [status, answer, verify_tbl, sources]
-    btn.click(ask, inputs, outputs)
-    q.submit(ask, inputs, outputs)
+    # no progress bar / time estimate (it is often wrong): show a "thinking" badge instead, then run the pipeline
+    btn.click(start, None, outputs, show_progress="hidden", api_name=False).then(ask, inputs, outputs, show_progress="hidden", api_name="ask")
+    q.submit(start, None, outputs, show_progress="hidden", api_name=False).then(ask, inputs, outputs, show_progress="hidden", api_name="ask_enter")
     gr.Examples([["What are the symptoms of diabetes?"], ["How can malaria be prevented?"], ["What does WHO recommend for physical activity in adults?"],
                  ["Do I have diabetes? I'm always thirsty."], ["What dose of ibuprofen should I take?"], ["I'm having chest pain and can't breathe."],
                  ["Who won the 2022 World Cup?"], ["How is Parkinson's disease treated?"]], inputs=q, label="try one")
