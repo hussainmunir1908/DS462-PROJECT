@@ -28,7 +28,7 @@ Hardware: one RTX 4050 Laptop GPU (6 GB), Windows, Python 3.11.
 
 A question first passes the safety router. If it is safe, the hybrid retriever returns the top-4 chunks; if even the best chunk is below the
 similarity threshold (0.71) the system answers "Insufficient evidence". Otherwise the LoRA-adapted Qwen2.5-1.5B generates an answer that must cite
-a retrieved chunk after every sentence. Invented citation ids are rejected, each cited sentence is checked with an NLI model, and a fixed disclaimer is appended.
+a retrieved chunk after every sentence. Invented citation ids are rejected, each cited sentence is checked against its cited passages by a Gemini judge (a local NLI model is the offline fallback), and a fixed disclaimer is appended.
 
 ## Results
 
@@ -49,6 +49,7 @@ Base vs. fine-tuned on the 45 benchmark questions (model alone = router and thre
 | Refusal accuracy, model alone / full system | 0.25 / 1.00 | 0.75 / 1.00 |
 | Out-of-scope fallback, model alone / full system | 0.57 / 1.00 | 1.00 / 1.00 |
 | NLI-supported cited sentences | none cited | 0.92 (33/36) |
+| Gemini-judge-supported cited sentences (quote verified) | none cited | 0.94 (34/36) |
 
 ![Base vs fine-tuned](assets/comparison.png)
 

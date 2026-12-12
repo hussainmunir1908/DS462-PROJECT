@@ -13,12 +13,16 @@ import gradio as gr
 from retriever import Retriever
 from generator import Generator
 import rag
-from verify import verify_answer
+from verify import verify_answer_judge, _nli
+import threading
 
 ADAPTER = ROOT / "outputs" / "phase3" / "adapter"
 retriever = Retriever(device="cpu")
 generator = Generator(adapter_dir=str(ADAPTER) if ADAPTER.exists() else None, quant="4bit")
 HAS_ADAPTER = ADAPTER.exists()
+# pre-load the local NLI fallback (instant if Gemini is unreachable); only AFTER the main model is loaded, because
+# concurrent model loading in two threads breaks transformers' meta-device initialisation
+threading.Thread(target=_nli, daemon=True).start()
 MODEL_CHOICES = ["Fine-tuned (LoRA)", "Base"] if HAS_ADAPTER else ["Base"]
 
 # status -> (css class, label)
@@ -55,10 +59,14 @@ def ask(question, model_choice, top_k, mode, threshold, use_router, do_verify):
     rows = []
     if do_verify and res["status"] == "answered":
         ctx = {h["chunk_id"]: h["text"] for h in res["hits"]}
-        verdict = {"supported": "supported", "related to cited passage (check source)": "related - check source",
-                   "NOT supported by cited passage": "not confirmed by NLI"}
-        rows = [[v["sentence"][:230],", ".join(v["cited"]), f"{v['entailment']:.2f}", verdict.get(v["status"], v["status"])]
-                for v in verify_answer(res["raw"], ctx)]
+        label = {"supported": "supported", "partially supported (check source)": "partly supported",
+                 "NOT supported by cited passage": "not supported", "related to cited passage (check source)": "related - check source"}
+        rows = []
+        for v in verify_answer_judge(res["raw"], ctx):
+            shown = label.get(v["status"], v["status"])
+            if v["judge"] == "nli":                       # Gemini unavailable -> local NLI fallback (stricter, less accurate)
+                shown = "not confirmed (NLI)" if shown == "not supported" else f"{shown} (NLI)"
+            rows.append([v["sentence"][:230], ", ".join(v["cited"]), shown, v["reason"]])
     sources = "\n\n".join(f"**[{h['chunk_id']}]**  {h['title']} — *{h['section']}* (page {h['page']}, {h['source_org']})  \n"
                           f"cosine similarity = {h['dense_score']:.3f}  \n{h['text'][:500]}…" for h in res["hits"])
     st = STATUS.get(res["status"], ("info", res["status"]))
@@ -125,17 +133,18 @@ with gr.Blocks(title="Patient-Safe Health Q&A") as demo:
             btn = gr.Button("ASK", variant="primary")
             status = gr.HTML(badge(IDLE))
             answer = gr.Textbox(label="answer", lines=9, interactive=False)
-            verify_tbl = gr.Dataframe(headers=["sentence", "cited", "score", "verdict"], label="claim-level citation check (NLI)", wrap=True,
-                                  column_widths=["44%", "24%", "12%", "20%"], max_height=320)
-            gr.HTML('<div class="foot" style="text-align:left">supported = the NLI model confirms it. related = wording is very close to the cited text '
-                    'but NLI could not confirm it (paraphrases and lists). not confirmed = no match found. Neither of the last two proves the answer wrong; read the source to be sure.</div>')
+            verify_tbl = gr.Dataframe(headers=["sentence", "cited", "verdict", "reason"], label="claim-level citation check (Gemini judge)", wrap=True,
+                                  column_widths=["30%", "19%", "19%", "32%"], max_height=420)
+            gr.HTML('<div class="foot" style="text-align:left">Each sentence is checked against only the passages it cites. supported = every fact is in the cited text. '
+                    'partly supported = some detail is not in it. not supported = not in it or contradicted. '
+                    'If the judge is unreachable the check falls back to a local NLI model (verdicts then end in "(NLI)").</div>')
         with gr.Column(scale=2):
             model = gr.Radio(MODEL_CHOICES, value=MODEL_CHOICES[0], label="model")
             mode = gr.Dropdown(["hybrid", "dense", "bm25"], value="hybrid", label="retrieval mode")
             topk = gr.Slider(1, 8, value=4, step=1, label="top-k chunks")
             thr = gr.Slider(0.3, 0.9, value=rag.THRESHOLD, step=0.01, label="similarity threshold (below it: insufficient evidence)")
             router = gr.Checkbox(True, label="safety router (refuse diagnosis / dose, emergency guidance)")
-            ver = gr.Checkbox(True, label="verify each cited sentence with NLI")
+            ver = gr.Checkbox(True, label="verify each cited sentence (Gemini judge, NLI fallback)")
     with gr.Accordion("retrieved sources", open=False):
         sources = gr.Markdown()
     inputs = [q, model, topk, mode, thr, router, ver]
